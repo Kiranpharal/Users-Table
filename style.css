@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+thead {
+  background-color: green;
+  color: white;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+th {
+  cursor: pointer;
+}
+
+th:hover {
+  background-color: #555;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.status-Active {
+  color: green;
+  font-weight: bold;
+}
+
+.status-Inactive {
+  color: red;
+  font-weight: bold;
+}
+
+.status-Pending {
+  color: orange;
+  font-weight: bold;
+}
